@@ -51,6 +51,7 @@ class FoodListWidget extends StatelessWidget {
 
     return SliverList(
       delegate: SliverChildBuilderDelegate((context, index) {
+
         return CustomFoodListCardWidget(
           imgUrl: foodItems[index % foodItems.length].imageUrl,
           title: foodItems[index % foodItems.length].name,

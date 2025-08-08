@@ -1,7 +1,6 @@
-import 'package:customscrollviewtest/widgets/food_list_header_widget.dart';
-import 'package:customscrollviewtest/widgets/food_list_widget.dart';
-import 'package:customscrollviewtest/widgets/campaign_widget.dart';
-import 'package:customscrollviewtest/widgets/restaurant_info_app_bar_widget.dart';
+import 'package:customscrollviewtest/utils/responsive_layout.dart';
+import 'package:customscrollviewtest/widgets/desktop_widget.dart';
+import 'package:customscrollviewtest/widgets/mobile_widget.dart';
 import 'package:flutter/material.dart';
 
 class HomeScreen extends StatelessWidget {
@@ -12,15 +11,9 @@ class HomeScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: Colors.grey.shade50,
       body: SafeArea(
-        child: CustomScrollView(slivers: [
-            RestaurantInfoAppBarWidget(),
-
-            CampaignWidget(),
-
-            FoodListHeaderWidget(),
-
-            FoodListWidget(),
-          ],
+        child: ResponsiveLayout(
+          mobile: MobileWidget(),
+          desktop: DesktopWidget(),
         ),
       ),
     );

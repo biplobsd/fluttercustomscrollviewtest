@@ -10,14 +10,11 @@ class RestaurantInfoAppBarWidget extends StatelessWidget {
   Widget build(BuildContext context) {
     return SliverAppBar(
       expandedHeight: 250,
-      toolbarHeight: 72,
-      actionsPadding: EdgeInsets.all(10),
-      excludeHeaderSemantics: true,
+      toolbarHeight: 30,
       surfaceTintColor: Colors.white,
-      centerTitle: true,
       pinned: true,
       backgroundColor: Colors.white,
-      forceElevated: true,
+      leadingWidth: 55,
       leading: BackButtonWidget(),
       flexibleSpace: FlexibleSpaceBar(
         background: RestaurantInfoAppBarBgWidget(),

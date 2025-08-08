@@ -47,8 +47,8 @@ class RestaurantInfoWidget extends StatelessWidget {
                     ),
                     child: CircleAvatar(
                       radius: 20,
-                      backgroundImage: NetworkImage(
-                        'https://stackfood-web.6amtech.com/assets/img/logo.png',
+                      backgroundImage: AssetImage(
+                        'assets/images/logo.png',
                       ),
                     ),
                   ),

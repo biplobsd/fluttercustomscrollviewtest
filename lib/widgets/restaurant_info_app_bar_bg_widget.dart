@@ -9,7 +9,7 @@ class RestaurantInfoAppBarBgWidget extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-      padding: EdgeInsets.only(bottom: 80),
+      padding: EdgeInsets.only(bottom: 150),
       child: ClipRRect(
         borderRadius: BorderRadius.only(
           bottomLeft: Radius.circular(20),

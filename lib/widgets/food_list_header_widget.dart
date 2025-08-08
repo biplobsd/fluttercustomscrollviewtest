@@ -6,7 +6,7 @@ class FoodListHeaderWidget extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return SliverAppBar(
-      toolbarHeight: 100,
+      toolbarHeight: 82,
       pinned: true,
       backgroundColor: Colors.white,
       surfaceTintColor: Colors.white,
@@ -16,6 +16,7 @@ class FoodListHeaderWidget extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
+              const SizedBox(height: 5),
               Row(
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
@@ -42,6 +43,7 @@ class FoodListHeaderWidget extends StatelessWidget {
                           ),
                         ),
                       ),
+                      const SizedBox(width: 5),
                       IconButton.outlined(
                         onPressed: () {},
                         icon: Icon(Icons.menu),
