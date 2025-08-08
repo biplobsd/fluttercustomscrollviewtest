@@ -1,7 +1,7 @@
-import 'package:customscrollviewtest/widgets/quick_actions_app_bar_widget.dart';
-import 'package:customscrollviewtest/widgets/recent_transactions_widget.dart';
-import 'package:customscrollviewtest/widgets/wallet_app_bar_widget.dart';
-import 'package:customscrollviewtest/widgets/welcome_app_bar_widget.dart';
+import 'package:customscrollviewtest/widgets/food_list_header_widget.dart';
+import 'package:customscrollviewtest/widgets/food_list_widget.dart';
+import 'package:customscrollviewtest/widgets/campaign_widget.dart';
+import 'package:customscrollviewtest/widgets/restaurant_info_app_bar_widget.dart';
 import 'package:flutter/material.dart';
 
 class HomeScreen extends StatelessWidget {
@@ -10,14 +10,18 @@ class HomeScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: CustomScrollView(
-        slivers: [
-          WelcomeAppBarWidget(),
-          WalletAppBarWidget(),
-          QuickActionsAppBarWidget(),
-          RecentTransactionsWidget(),
-          SliverFillRemaining(),
-        ],
+      backgroundColor: Colors.grey.shade50,
+      body: SafeArea(
+        child: CustomScrollView(slivers: [
+            RestaurantInfoAppBarWidget(),
+
+            CampaignWidget(),
+
+            FoodListHeaderWidget(),
+
+            FoodListWidget(),
+          ],
+        ),
       ),
     );
   }
